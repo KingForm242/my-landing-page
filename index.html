@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions Lead Engine - Predictable, High-Quality Leads for Treatment Centers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #1a202c;
+            background: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #0f2942;
+            padding: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f2942 0%, #1a3a5c 100%);
+            color: #ffffff;
+            padding: 80px 0 100px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .subheadline {
+            font-size: 22px;
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 48px;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #ffffff;
+            padding: 80px 0;
+            margin-top: -40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .benefits-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .benefits h2 {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 48px;
+            color: #0f2942;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 36px;
+            padding: 24px;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            background: #f8f9fa;
+        }
+
+        .benefit-icon {
+            background: #0f2942;
+            color: #ffffff;
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-right: 24px;
+        }
+
+        .benefit-content h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #0f2942;
+        }
+
+        .benefit-content p {
+            font-size: 16px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .how-it-works h2 {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #0f2942;
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .step {
+            text-align: center;
+            padding: 32px 24px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(15, 41, 66, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .step:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(15, 41, 66, 0.12);
+        }
+
+        .step-number {
+            background: #0f2942;
+            color: #ffffff;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+
+        .step h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #0f2942;
+        }
+
+        .step p {
+            font-size: 16px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background: #ffffff;
+            padding: 80px 0;
+        }
+
+        .testimonials h2 {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #0f2942;
+        }
+
+        .testimonials-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: #f8f9fa;
+            padding: 32px;
+            border-radius: 12px;
+            border-left: 4px solid #0f2942;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #2d3748;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-info {
+            flex: 1;
+        }
+
+        .author-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: #0f2942;
+            margin-bottom: 4px;
+        }
+
+        .author-title {
+            font-size: 14px;
+            color: #718096;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #0f2942 0%, #1a3a5c 100%);
+            border-radius: 12px;
+            padding: 60px 40px;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 20px 60px rgba(15, 41, 66, 0.25);
+        }
+
+        .cta-box h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 16px;
+        }
+
+        .cta-box p {
+            font-size: 18px;
+            color: #e2e8f0;
+            margin-bottom: 32px;
+        }
+
+        /* Form */
+        .email-form {
+            display: flex;
+            gap: 12px;
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .email-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 16px 20px;
+            font-size: 16px;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .email-input:focus {
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+        }
+
+        .submit-btn {
+            padding: 16px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            background: #ffffff;
+            color: #0f2942;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .submit-btn:hover {
+            background: #f8f9fa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+        }
+
+        .privacy-note {
+            font-size: 13px;
+            color: #cbd5e0;
+            margin-top: 16px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f2942;
+            color: #cbd5e0;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero .subheadline {
+                font-size: 18px;
+            }
+
+            .benefits {
+                padding: 60px 0;
+                margin-top: -30px;
+            }
+
+            .benefits-container {
+                padding: 0 20px;
+            }
+
+            .benefits h2 {
+                font-size: 28px;
+            }
+
+            .benefit-item {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .benefit-icon {
+                margin-right: 0;
+                margin-bottom: 16px;
+            }
+
+            .how-it-works {
+                padding: 60px 0;
+            }
+
+            .how-it-works h2 {
+                font-size: 28px;
+                margin-bottom: 40px;
+            }
+
+            .steps-container {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .testimonials {
+                padding: 60px 0;
+            }
+
+            .testimonials h2 {
+                font-size: 28px;
+                margin-bottom: 40px;
+            }
+
+            .testimonials-container {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .cta-box {
+                padding: 40px 24px;
+            }
+
+            .cta-box h2 {
+                font-size: 26px;
+            }
+
+            .email-form {
+                flex-direction: column;
+            }
+
+            .email-input {
+                min-width: 100%;
+            }
+
+            .submit-btn {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero {
+                padding: 60px 0 80px;
+            }
+
+            .benefit-content h3 {
+                font-size: 20px;
+            }
+
+            .benefit-content p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Admissions Lead Engine</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Predictable, High-Quality Admissions Leads—Without the Marketing Headaches</h1>
+            <p class="subheadline">An AI-powered system that generates, qualifies, and reports treatment-ready inquiries while you focus on patient care</p>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="benefits-container">
+            <h2>Your Complete Admissions Engine</h2>
+            
+            <div class="benefit-item">
+                <div class="benefit-icon">1</div>
+                <div class="benefit-content">
+                    <h3>Admissions-Ready Leads, Automatically</h3>
+                    <p>No more chasing unqualified inquiries or managing multiple agency relationships. Our AI engine identifies and qualifies high-intent prospects 24/7, delivering only treatment-ready leads to your intake team.</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <div class="benefit-icon">2</div>
+                <div class="benefit-content">
+                    <h3>Zero Manual Management Required</h3>
+                    <p>The system runs quietly in the background with full compliance safeguards built in. No spreadsheets, no daily check-ins, no technical expertise needed. Just consistent, qualified leads flowing into your pipeline.</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <div class="benefit-icon">3</div>
+                <div class="benefit-content">
+                    <h3>Plain-English Executive Reporting</h3>
+                    <p>Get clear, actionable insights without marketing jargon. See exactly where your leads are coming from, conversion rates, and ROI—delivered monthly in a format that makes sense for treatment center operators.</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <div class="benefit-icon">4</div>
+                <div class="benefit-content">
+                    <h3>Predictable Monthly Investment</h3>
+                    <p>One flat monthly fee covers everything: lead generation, automated qualification, compliance monitoring, and executive reporting. No hidden costs, no surprise invoices, no agency retainers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Quick Onboarding</h3>
+                    <p>We configure the system to your facility's specific intake criteria, compliance requirements, and geographic focus. Setup takes days, not weeks.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>AI-Powered Lead Generation</h3>
+                    <p>Our system identifies and engages high-intent prospects across multiple channels, qualifying them against your criteria before they ever reach your team.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Admissions-Ready Delivery</h3>
+                    <p>Qualified leads flow directly to your intake staff with full context and compliance documentation. You get monthly reporting that shows exactly what's working.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Treatment Centers Are Saying</h2>
+            <div class="testimonials-container">
+                <div class="testimonial">
+                    <p class="testimonial-text">"We were spending $8,000/month on an agency that sent us leads we had to chase down and qualify ourselves. This system delivers better-qualified prospects at half the cost, and I don't have to manage anyone. It just works."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Sarah Mitchell</div>
+                            <div class="author-title">Executive Director, Recovery Springs Treatment Center, Georgia</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"The automated qualification piece is what sold me. We were getting 50-60 inquiries a month but only 8-10 were actually ready for treatment. Now we get 15-20 pre-qualified leads and our intake team can focus on conversion instead of detective work."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Marcus Thompson</div>
+                            <div class="author-title">Owner, Coastal Path Behavioral Health, South Carolina</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"I was skeptical about AI-powered anything, but the reporting made it clear within the first month. We're seeing a 40% increase in qualified admissions inquiries, and I finally have visibility into where our best leads are coming from."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Dr. Jennifer Alvarez</div>
+                            <div class="author-title">Clinical Director, Palmetto Recovery Center, Florida</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Ready for Predictable Admissions Growth?</h2>
+                <p>Get a free analysis of your current lead flow and see how we can optimize your admissions pipeline.</p>
+                <form class="email-form" action="#" method="post">
+                    <input type="email" class="email-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="submit-btn">Get Free Analysis</button>
+                </form>
+                <p class="privacy-note">We respect your privacy. No spam, ever.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Admissions Lead Engine. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
